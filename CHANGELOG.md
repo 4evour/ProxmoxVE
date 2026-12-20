@@ -606,6 +606,14 @@ Exercise vigilance regarding copycat or coat-tailing sites that seek to exploit 
 
 </details>
 
+## 2026-12-20
+
+### 🚀 Updated Scripts
+
+  - #### 🐞 Bug Fixes
+
+    - mail-archiver: keep the new version and new settings on update [@MickLesk](https://github.com/MickLesk) ([#19503](https://github.com/community-scripts/ProxmoxVE/pull/19503))
+
 ## 2026-12-19
 
 ### 🚀 Updated Scripts
